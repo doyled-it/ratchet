@@ -1,0 +1,4 @@
+# Cloudflare publishes this folder. Ignore everything, then allow what the page needs.
+# Do not add !/_headers: wrangler reads that file anyway, and allowing it makes it public.
+/*
+!/index.html
