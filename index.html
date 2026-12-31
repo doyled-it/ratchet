@@ -116,6 +116,15 @@
   .fig-sub{font-family:var(--mono);font-size:11.5px;letter-spacing:.04em;color:var(--ink-faint);margin:0 0 16px;text-transform:uppercase}
   svg{display:block;width:100%;height:auto;overflow:visible}
 
+  .illus{font-family:var(--mono);font-size:12px;color:var(--ink-faint);margin:8px 0 0}
+
+  /* signal table */
+  .signals{width:100%;border-collapse:collapse;font-size:14.5px;color:var(--ink)}
+  .signals th{font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-faint);text-align:left;padding:0 8px 10px 0;vertical-align:bottom}
+  .signals td{padding:11px 8px 11px 0;border-top:1px solid var(--line);vertical-align:top;line-height:1.35}
+  .signals td small{display:block;font-family:var(--mono);font-size:11px;color:var(--ink-faint)}
+  .signals .e{color:var(--ember);font-weight:600} .signals .j{color:var(--jade);font-weight:600}
+
   /* legend */
   .legend{display:flex;flex-wrap:wrap;gap:16px 22px;margin:6px 0 4px;font-family:var(--mono);font-size:12px;color:var(--ink-dim)}
   .legend span{display:inline-flex;align-items:center;gap:8px}
@@ -162,7 +171,7 @@
   <div class="wrap">
     <div class="kicker rv"><span style="color:var(--ember);font-weight:700">Ratchet</span> &middot; a data essay on weight, willpower, and biology</div>
     <h1 class="title rv">The body<br><em>fights back.</em></h1>
-    <p class="lede rv">Most popular diets perform about the same. Calories in, calories out is real but incomplete. And the cruelest finding is this: weight behaves like a <strong>ratchet</strong>, easy to click upward and stubbornly hard to let back down, because once a person loses weight the body fights for years to put it back. Here is what the evidence actually shows, and why "just eat less" misses how steep the climb really is.</p>
+    <p class="lede rv">Most popular diets perform about the same. Calories in, calories out is real but incomplete. And the cruelest finding is this: weight behaves like a <strong>ratchet</strong>, easy to click upward and stubbornly hard to let back down, because once a person loses weight the body pushes to put it back, in some studies for a year or more. Here is what the evidence actually shows, and why "just eat less" misses how steep the climb really is.</p>
 
     <div class="hero-fig rv">
       <div class="legend">
@@ -170,7 +179,8 @@
         <span><i style="background:var(--ember)"></i>What biology pulls back</span>
         <span><i style="background:var(--ink-faint);height:2px;width:18px;border-radius:1px"></i>The defended baseline</span>
       </div>
-      <svg id="heroChart" viewBox="0 0 940 300" role="img" aria-label="A weight curve dropping with effort then being pulled back up toward a defended baseline"></svg>
+      <svg id="heroChart" viewBox="0 0 940 300" role="img" aria-label="Illustration: a weight curve dropping with effort then being pulled back up toward a defended baseline"></svg>
+      <p class="illus">Illustration of the argument, not data.</p>
     </div>
 
     <div class="scrollcue rv"><span class="bar"></span> Scroll to read the evidence</div>
@@ -184,23 +194,24 @@
       <span class="eyebrow">The premise &middot; Do the diets work</span>
       <h2>No diet has a <em>secret engine.</em></h2>
     </div>
-    <p class="big rv dim">My skepticism here was well placed. When researchers put the famous diets head to head and control them properly, the branded approach almost never matters. What matters is whether a person can stick to it.</p>
+    <p class="big rv dim">My skepticism here was well placed. When researchers put the famous diets head to head and control them properly, the differences between brands are small. What seems to matter more is whether a person can stick to it.</p>
 
-    <p class="rv">The cleanest test is Stanford's <strong>DIETFITS</strong> trial: 609 adults randomized to a healthy low-fat or a healthy low-carb diet for a year. Both groups lost roughly the same amount, around five to six kilograms, and matching people to a diet by their genes or insulin response gave no edge. The earlier <strong>POUNDS LOST</strong> trial varied fat, protein, and carbohydrate ratios and found weight loss did not track the macros. A large review of the named commercial diets reached the same verdict: similar modest losses across all of them, with adherence as the real predictor.</p>
+    <p class="rv">The cleanest test is Stanford's <strong>DIETFITS</strong> trial: 609 adults randomized to a healthy low-fat or a healthy low-carb diet for a year. Both groups lost roughly the same amount, around five to six kilograms, and matching people to a diet by their genes or insulin response gave no edge. The earlier <strong>POUNDS LOST</strong> trial varied fat, protein, and carbohydrate ratios for two years and found that the mix made no significant difference. A review of 48 trials of named diets reached the same verdict: the differences between them were small. Sticking with the plan is the better lead. In a one-year trial of four popular diets, how closely people followed theirs tracked how much they lost, and which diet it was did not. That link is only a correlation, but it is a telling one.</p>
   </div>
 
   <div class="fig rv" data-chart="diets">
     <div class="card">
-      <p class="fig-title">Twelve months, different diets, nearly identical results</p>
-      <p class="fig-sub">Mean weight change at ~1 year &middot; kilograms</p>
+      <p class="fig-title">One year, four famous diets, similar results</p>
+      <p class="fig-sub">Mean weight change at 1 year &middot; kilograms</p>
       <svg id="dietChart" viewBox="0 0 880 360" aria-label="Bar chart comparing weight loss across diets, all roughly similar"></svg>
-      <p class="cap"><b>Source:</b> Gardner et al., DIETFITS, JAMA 2018 (low-fat vs low-carb); Sacks et al., POUNDS LOST, NEJM 2009; Johnston et al., JAMA 2014 (named-diet meta-analysis). Bars are approximate mean changes; differences between diets were small and mostly not significant.</p>
+      <p class="cap"><b>Source:</b> Dansinger et al., JAMA 2005. One trial, 160 adults, 40 per diet. Only 50 to 65% of each group finished, and dropouts are counted as no change, which pulls every bar toward zero. Which diet a person was on did not predict how much they lost.</p>
     </div>
   </div>
 
   <div class="wrap">
     <h3 class="rv">So why does keto feel like magic in week one?</h3>
-    <p class="rv">Because most of that first whoosh is water, not fat. The body stores carbohydrate as glycogen, and every gram of glycogen holds roughly three to four grams of water with it. Cut carbs and the body drains that reservoir fast, dropping several pounds that have nothing to do with body fat. When metabolism is measured in tightly controlled feeding studies, low-carb diets show no meaningful "fat-burning advantage." Any difference is on the order of a few dozen calories a day, small enough to vanish into measurement noise. Keto can absolutely help a given person, but through appetite and structure, not a metabolic loophole.</p>
+    <p class="rv">Because much of that first whoosh is water, not fat. The body stores carbohydrate as glycogen, and every gram of glycogen holds roughly three to four grams of water with it. Cut carbs and the body drains that reservoir fast. In one small 10-day study of people eating 800 calories a day, water made up 61 percent of the weight lost on a ketogenic diet and 37 percent on a mixed one. And when tightly controlled feeding studies are pooled, low-carb diets show no "fat-burning advantage": the difference, about 26 calories a day, slightly favored the lower-fat diets.</p>
+    <p class="rv">This one is still argued. A large trial of people holding on to a weight loss reported that they burned around 200 calories a day more on a low-carb diet than on a high-carb one. Critics have challenged that analysis, and its authors have answered. Keto can absolutely help a given person. If it does, the likelier route is appetite (a review of trials found it takes a modest edge off hunger, though in one inpatient study people ate more on a ketogenic diet than on a low-fat one), not a metabolic loophole.</p>
   </div>
 </section>
 
@@ -213,22 +224,22 @@
     </div>
     <p class="big rv dim">Energy balance governs weight. No one loses fat without a net deficit; that part is essentially physics. The trap is treating it like a simple thermostat, where both numbers sit still and only deliberate choices move them. They do not sit still.</p>
 
-    <p class="rv"><span class="accent-j">"Calories out"</span> is not one number. It is resting metabolism (the largest piece), the energy spent digesting food, deliberate exercise, and all the fidgeting and movement no one thinks about. Every one of those can shrink when a person eats less. <span class="accent-e">"Calories in"</span> is not fully under conscious control either. How full a food leaves someone, how fast it gets eaten, and how much the body absorbs all shift with what is on the plate.</p>
+    <p class="rv"><span class="accent-j">"Calories out"</span> is not one number. It is resting metabolism (the largest piece), the energy spent digesting food, deliberate exercise, and all the fidgeting and movement no one thinks about. Every one of those can shrink when a person eats less and loses weight. <span class="accent-e">"Calories in"</span> is not fully under conscious control either. How full a food leaves someone, how fast it gets eaten, and how much the body absorbs all shift with what is on the plate.</p>
 
-    <p class="rv">A tightly controlled feeding study showed how much the food itself matters. With calories, sugar, fat, and fiber matched, people allowed to eat freely consumed about <strong>500 more calories a day</strong> on an ultra-processed menu than on an unprocessed one, and gained weight, simply because processed food is easy to eat quickly and slow to satisfy. Same calories on paper, very different outcomes in a body.</p>
+    <p class="rv">A tightly controlled feeding study showed how much the food itself matters. Twenty adults lived in a research ward and spent two weeks on each of two menus. With the calories, sugar, fat, and fiber on offer matched, and free to eat as much as they liked, they took in about <strong>500 more calories a day</strong> on the ultra-processed menu than on the unprocessed one, and gained weight. They ate it faster, and its solid food packed more calories into each bite, yet they did not report feeling any less full. Why it happens is still an open question. Same calories on paper, very different outcomes in a body.</p>
   </div>
 
   <div class="fig rv" data-chart="cico">
     <div class="card">
-      <p class="fig-title">Same calories on the label, 500 a day apart at the table</p>
-      <p class="fig-sub">Ad-lib daily intake, matched macros &middot; kcal/day</p>
+      <p class="fig-title">Same calories on offer, about 500 a day apart at the table</p>
+      <p class="fig-sub">Eat-as-you-like intake, matched menus &middot; kcal/day</p>
       <svg id="upfChart" viewBox="0 0 880 280" aria-label="Bar chart showing higher calorie intake on ultra-processed diet"></svg>
-      <p class="cap"><b>Source:</b> Hall et al., Cell Metabolism 2019, inpatient metabolic-ward crossover. Both menus were matched for calories presented, macronutrients, sugar, sodium and fiber; participants simply ate more of the processed one.</p>
+      <p class="cap"><b>Source:</b> Hall et al., Cell Metabolism 2019, inpatient metabolic-ward crossover. Menus were matched for calories offered, macronutrients, sugar, sodium and fiber, partly with fiber added to drinks. Across all 14 days on each diet the gap was 508 kcal a day. The bars show the energy-measurement days, the totals the paper tabulates (a gap of 472).</p>
     </div>
   </div>
 
   <div class="wrap">
-    <p class="rv">The one lever with real leverage is protein. It costs more energy to digest than carbohydrate or fat, and it is the most filling of the three, which quietly nudges both sides of the equation in a favorable direction. That is most of the practical truth behind every diet that works: it is a delivery system for eating somewhat less, somewhat more comfortably, for long enough to matter.</p>
+    <p class="rv">If any nutrient has an edge, it is protein. It costs more energy to digest, and higher-protein diets tend to leave people fuller, which quietly nudges both sides of the equation in a favorable direction. The edge is modest: across 24 trials, people lost about 0.8 kilograms more than on standard-protein diets over about 12 weeks, and in POUNDS LOST the higher-protein groups did not lose significantly more at two years. Most of the practical truth behind a diet that works is this: it is a delivery system for eating somewhat less, somewhat more comfortably, for long enough to matter.</p>
   </div>
 </section>
 
@@ -239,46 +250,58 @@
       <span class="eyebrow">The trap &middot; Why it is so hard to keep off</span>
       <h2>Lose the weight, and the body treats it as an <em>emergency.</em></h2>
     </div>
-    <p class="big rv dim">This is the part that deserves empathy. The regain is a survival system doing exactly what it evolved to do, to people who are trying as hard as they can.</p>
+    <p class="big rv dim">This is the part that deserves empathy. Much of the pull toward regain is a survival system doing what it evolved to do, even to people who are trying hard.</p>
 
-    <p class="rv">Follow the contestants from <strong>"The Biggest Loser"</strong>. The sample is small, just fourteen, and the loss was extreme and rapid, under a television regimen, so take it as a vivid illustration rather than proof on its own. They lost an average of 58 kilograms. Their resting metabolism fell with it, which is what anyone would expect for a smaller body. But six years later, after most had regained much of the weight, their metabolism had not recovered. It was still running about <span class="accent-e">700 calories a day below where they started</span>, and roughly <span class="accent-e">500 of those calories were unexplained by their body size alone</span>. Their bodies were burning far less fuel than a person of the same weight who had never dieted. They were, in effect, being penalized for having lost weight.</p>
+    <p class="rv">Follow the contestants from <strong>"The Biggest Loser"</strong>. The sample is small, just fourteen, and the loss was extreme and rapid, under a television regimen, so take it as a vivid illustration rather than proof on its own. They lost an average of 58 kilograms in 30 weeks. Their resting metabolism fell by about 610 calories a day. Some of that is expected for a smaller body, but about 275 of it was more than their new size and age would predict. Six years later, after regaining about 41 of those kilograms on average, their metabolism had not recovered. It was still running about <span class="accent-e">700 calories a day below where they started</span>, and roughly <span class="accent-e">500 of those calories were more than body composition and age could explain</span>, judged against a formula built from their own pre-show measurements. It looked like a penalty for having lost weight.</p>
+
+    <p class="rv">How big this effect is, and how long it lasts, is argued. A 2022 reanalysis by the study's senior author links it to the heavy exercise many contestants kept up. A larger trial of a milder diet found a slowdown of about 90 calories a day right after the diet, about 40 after a few weeks at a steady weight, and none at one year in those followed that long. Neither study found that the slowdown right after the weight loss predicted who would regain. On the other side, careful inpatient work has found that people who kept off 10 percent or more for over a year still burned less than their size predicted.</p>
   </div>
 
   <div class="fig rv" data-chart="bl">
     <div class="card">
-      <p class="fig-title">The metabolism that never came back</p>
+      <p class="fig-title">Six years later, it had not come back</p>
       <p class="fig-sub">Resting metabolic rate &middot; kcal/day &middot; "Biggest Loser" contestants</p>
       <svg id="blChart" viewBox="0 0 880 380" aria-label="Resting metabolic rate dropping during weight loss and staying suppressed six years later"></svg>
-      <p class="cap"><b>Source:</b> Fothergill et al., Obesity 2016. Six years on, despite regaining ~41 kg of the ~58 kg lost, resting metabolism stayed about 700 kcal/day below baseline. The dashed marker shows where metabolism "should" sit for their regained body size; the gap below it is metabolic adaptation that did not fade.</p>
+      <p class="cap"><b>Source:</b> Fothergill et al., Obesity 2016, 14 people. Dots are measured averages; the lines only join them. Six years on, after regaining ~41 kg of the ~58 kg lost, resting metabolism was about 700 kcal/day below baseline. The dashed marker is what a formula from their own pre-show bodies predicts for their six-year size; the gap below it is called metabolic adaptation. How large and lasting it is in general is disputed.</p>
     </div>
   </div>
 
   <div class="wrap">
-    <p class="pull rv">The people who kept the most weight off were the ones whose metabolism slowed the most.</p>
+    <p class="pull rv">Among those fourteen, the people who kept the most weight off were also the ones whose metabolism had slowed the most.</p>
 
     <h3 class="rv">And the hunger does not switch off either.</h3>
-    <p class="rv">Metabolism is only half the defense. In a study tracking appetite hormones through weight loss, the changes were still there a full year later. Ghrelin, the hormone that drives hunger, stayed <span class="accent-e">elevated</span>. Leptin and the gut hormones that signal fullness stayed <span class="accent-e">suppressed</span>. And the people reported being measurably hungrier than before they ever lost the weight. The body was not just burning less. It was actively turning up the pressure to eat, and keeping it turned up.</p>
+    <p class="rv">Metabolism is only half the defense. A study followed 50 people through a 10-week very-low-energy diet and checked their appetite hormones again about a year later. Ghrelin, the hormone that drives hunger, was still <span class="accent-e">elevated</span>. Leptin and two gut hormones that signal fullness were still <span class="accent-e">suppressed</span>. And the people reported being measurably hungrier than before they ever lost the weight. Not everything moved one way (pancreatic polypeptide, another fullness signal, went up), and it is one study with no comparison group. Still, the picture is of a body that was not just burning less. It was still pressing to eat.</p>
   </div>
 
   <div class="fig rv" data-chart="horm">
     <div class="card">
       <p class="fig-title">A year later, still hungrier than the day they started</p>
-      <p class="fig-sub">Change from baseline at 1 year, after losing ~13.5 kg</p>
-      <svg id="hormChart" viewBox="0 0 880 320" aria-label="Hunger hormones and subjective hunger remaining altered one year after weight loss"></svg>
-      <p class="cap"><b>Source:</b> Sumithran et al., NEJM 2011. One year after the initial loss, hunger-promoting signals remained raised and fullness signals remained lowered, alongside a real increase in felt hunger. Bars show direction and relative persistence of the changes.</p>
+      <p class="fig-sub">Direction of change from baseline &middot; no sizes shown</p>
+      <table class="signals">
+        <thead><tr><th scope="col">Signal</th><th scope="col">After the 10-week diet</th><th scope="col">At 62 weeks</th></tr></thead>
+        <tbody>
+          <tr><td>Ghrelin<small>drives hunger</small></td><td class="e">&uarr; up</td><td class="e">&uarr; still up</td></tr>
+          <tr><td>Felt hunger<small>self-rated</small></td><td class="e">&uarr; up</td><td class="e">&uarr; still up</td></tr>
+          <tr><td>Leptin<small>fullness</small></td><td class="e">&darr; down</td><td class="e">&darr; still down</td></tr>
+          <tr><td>Peptide YY<small>fullness</small></td><td class="e">&darr; down</td><td class="e">&darr; still down</td></tr>
+          <tr><td>Cholecystokinin<small>fullness</small></td><td class="e">&darr; down</td><td class="e">&darr; still down</td></tr>
+          <tr><td>Pancreatic polypeptide<small>fullness</small></td><td class="j">&uarr; up</td><td class="j">&uarr; still up</td></tr>
+        </tbody>
+      </table>
+      <p class="cap"><b>Source:</b> Sumithran et al., NEJM 2011, 50 people enrolled, very-low-energy diet, mean loss 13.5 kg at week 10. Directions at 62 weeks as summarized in Greenway, Int J Obes 2015. <span style="color:var(--ember)">Orange</span> pushes toward eating, <span style="color:var(--jade)">green</span> away from it.</p>
     </div>
   </div>
 
   <div class="wrap">
-    <p class="rv">Put the two together and the regain statistics stop looking like failures of discipline. Across long-term studies, people regain on the order of <strong>80 percent of their lost weight within five years</strong>. Only about one in five keeps off a meaningful amount for the long haul. These are people fighting a body that lowered its fuel use, raised its hunger, and then waited, patiently, for willpower to run out.</p>
+    <p class="rv">Put the two together and the regain statistics look much less like failures of discipline. Across 29 US studies of structured weight-loss programs, people had on average kept only about a fifth of their initial loss at five years, so <strong>close to 80 percent came back</strong>. Most still weighed more than three kilograms less than when they started. By another estimate, only about one in five overweight adults loses at least 10 percent of body weight and keeps it off for at least a year. The two studies above suggest what many of those people are up against: a body that has lowered its fuel use and raised its hunger, and waits patiently for willpower to run out.</p>
 
     <div class="stats rv">
-      <div class="stat j"><div class="n">~80%</div><div class="l">of lost weight typically regained within 5 years</div></div>
-      <div class="stat"><div class="n">~500</div><div class="l">kcal/day metabolism stayed suppressed, beyond body size, years later</div></div>
-      <div class="stat"><div class="n">1 in 5</div><div class="l">roughly the share who maintain meaningful loss long term</div></div>
+      <div class="stat j"><div class="n">~80%</div><div class="l">of lost weight regained on average by 5 years, US programs</div></div>
+      <div class="stat"><div class="n">~500</div><div class="l">kcal/day below prediction 6 years on, in 14 contestants. Other studies find far less</div></div>
+      <div class="stat"><div class="n">1 in 5</div><div class="l">roughly the share who keep off 10% or more for at least a year</div></div>
     </div>
 
-    <p class="rv">This is the nuance I was after, the ground between two bad slogans. "People can't lose weight" is false; people lose weight all the time. "Just eat less and move more" is technically true and almost useless, because it describes the task while ignoring that the body rewrites the rules the moment a person starts. Sustained weight loss is genuinely hard work, against an opponent that gets stronger the more it loses. Treating it as a character flaw is both wrong on the science and cruel in the doing.</p>
+    <p class="rv">This is the nuance I was after, the ground between two bad slogans. "People can't lose weight" is false; people lose weight all the time. "Just eat less and move more" is technically true and almost useless, because it describes the task while ignoring that the body rewrites the rules the moment a person starts. Sustained weight loss is genuinely hard work, against an opponent that pushes harder the more it loses (one modeling study of people with type 2 diabetes estimated that appetite rose by about 100 calories a day for every kilogram lost). Treating it as a character flaw is both wrong on the science and cruel in the doing.</p>
   </div>
 </section>
 
@@ -287,21 +310,21 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow">The asymmetry &middot; why prevention beats reversal</span>
-      <h2>Prevention is far easier than <em>reversal.</em></h2>
+      <h2>Prevention is easier than <em>reversal.</em></h2>
     </div>
-    <p class="big rv dim">The defense I just walked through is lopsided. The body fights weight loss far harder than it fights weight gain. That single fact is why the cheapest pound to lose is the one I never put on.</p>
+    <p class="big rv dim">The defense I just walked through looks lopsided. The body appears to fight weight loss harder than it fights weight gain. That is why the cheapest pound to lose is the one I never put on.</p>
 
-    <p class="rv">Researchers call it asymmetric regulation. Lose weight and the body mounts a full counterattack of hunger and slowed metabolism. Gain weight and the pushback is weak and easily overridden. One obesity researcher summed it up bluntly: <strong>"obesity protects obesity."</strong></p>
+    <p class="rv">Researchers call it asymmetric regulation. Lose weight and the body mounts a counterattack of hunger and slowed metabolism. Gain weight and the pushback seems weaker and easier to override, though the lopsidedness is not total: in one careful study, energy burn rose after a 10 percent gain about as much as it fell after a 10 percent loss. The review that lays out the asymmetry also argues that modern food and surroundings can swamp the whole control system. The obesity researcher W. T. Garvey has put the trap bluntly: <strong>"obesity protects obesity."</strong></p>
 
-    <p class="rv">And it gets more durable than appetite and metabolism alone. Fat cells are the storage tanks, and their <strong>number is mostly set by early adulthood and barely changes after that</strong>. When I gain, those cells swell, and a long enough surplus can even add new ones. Here is the catch the research is clear on: when I lose the weight, the cells shrink, <strong>they do not disappear</strong>. I am left with the same set of tanks, or more, now sitting empty and biologically primed to refill. A body that has been heavier keeps the hardware to get there again.</p>
+    <p class="rv">And it gets more durable than appetite and metabolism alone. Fat cells are the storage tanks, and their <strong>number is mostly set by early adulthood and barely changes after that</strong>. When I gain, those cells swell. A surplus can also add new ones: in an 8-week overfeeding study, lean adults grew new fat cells in their lower body. And here is the catch: even after major weight loss, the cells shrink but <strong>their number does not fall</strong>. I am left with the same set of tanks, maybe more, now smaller and with room to refill. A body that has been heavier likely keeps the hardware to get there again.</p>
   </div>
 
   <div class="fig rv" data-chart="cell">
     <div class="card">
       <p class="fig-title">Lose the fat, keep the tanks</p>
-      <p class="fig-sub">Fat-cell number holds steady; only the size changes</p>
+      <p class="fig-sub">Losing weight shrinks fat cells; it does not remove them</p>
       <svg id="cellChart" viewBox="0 0 880 250" aria-label="Diagram showing fat cells enlarging with weight gain then shrinking but not disappearing with weight loss"></svg>
-      <p class="cap"><b>Source:</b> Spalding et al., Nature 2008. Fat-cell number is set largely in childhood and adolescence and stays roughly constant in adulthood (about 10% renewed per year), with the count holding even after major weight loss. Cells shrink during weight loss rather than vanishing.</p>
+      <p class="cap"><b>Diagram, not to scale.</b> <b>Source:</b> Spalding et al., Nature 2008. Fat-cell number is set largely in childhood and adolescence and stays roughly constant in adulthood (about 10% renewed per year), with the count holding even after major weight loss. Cells shrink during weight loss rather than vanishing. Overfeeding can add some new cells (Tchoukalova, PNAS 2010), which this diagram leaves out.</p>
     </div>
   </div>
 
@@ -334,37 +357,37 @@
   <div class="wrap">
     <div class="sec-head rv">
       <span class="eyebrow gold">The lever &middot; What GLP-1s change</span>
-      <h2>The first tool that fights <em>back against the body.</em></h2>
+      <h2>Medicine that fights <em>back against the body.</em></h2>
     </div>
     <p class="big rv dim">If the core problem is a biology that defends fat with hunger and a slowed metabolism, then the shift with GLP-1 medications is that they reach into that biology directly, instead of asking people to out-discipline it.</p>
 
-    <p class="rv">Drugs like <span class="accent-g">semaglutide</span> (Wegovy) and <span class="accent-g">tirzepatide</span> (Zepbound) mimic and amplify the gut hormones that tell the brain it is full. They blunt appetite, quiet the constant food noise, and slow how fast the stomach empties. In effect they push back on the exact hunger signal that defeats dieters in the Sumithran study. That is why the results are on a different scale from anything diet alone has produced.</p>
+    <p class="rv">Drugs like <span class="accent-g">semaglutide</span> (Wegovy) and <span class="accent-g">tirzepatide</span> (Zepbound) mimic and amplify gut hormones involved in fullness. They blunt appetite and food cravings, and can slow how fast the stomach empties, an effect that tends to fade with continued dosing. In effect they push back on the kind of hunger that dogged the dieters in the Sumithran study. That is why the results are on a different scale from what diet programs typically sustain.</p>
   </div>
 
   <div class="fig rv" data-chart="glp">
     <div class="card">
-      <p class="fig-title">A different order of magnitude</p>
-      <p class="fig-sub">Average weight loss in trials &middot; percent of body weight</p>
-      <svg id="glpChart" viewBox="0 0 880 360" aria-label="Bar chart of weight loss by intervention, with GLP-1 drugs far exceeding lifestyle alone"></svg>
-      <p class="cap"><b>Source:</b> STEP-1 (semaglutide, 14.9%, NEJM 2021); SURMOUNT-1 (tirzepatide, 22.5%); SURMOUNT-5 head-to-head (tirzepatide 20.2% vs semaglutide 13.7%, 2025); retatrutide phase-2 (~24%, investigational). Lifestyle figure is typical maintained loss from behavioral programs.</p>
+      <p class="fig-title">On a different scale</p>
+      <p class="fig-sub">Average weight loss at 68 to 72 weeks &middot; percent of body weight</p>
+      <svg id="glpChart" viewBox="0 0 880 360" aria-label="Bar chart of weight loss in two trials: each drug far exceeds its placebo arm"></svg>
+      <p class="cap"><b>Source:</b> STEP 1 (NEJM 2021, 68 weeks) and SURMOUNT-1 (NEJM 2022, 72 weeks, 15 mg dose). Both count everyone randomized, whether or not they stayed on treatment, and both arms got lifestyle support. They are separate trials, so compare across them with care. Head to head (SURMOUNT-5, open label): tirzepatide 20.2%, semaglutide 13.7%. Retatrutide, still investigational, reached 23.7% (placebo 4.6%) at 68 weeks in a phase 3 trial of people with knee osteoarthritis.</p>
     </div>
   </div>
 
   <div class="wrap">
-    <p class="rv">But the same drug trials show the limit. When people <strong>stop</strong> the medication, the defended biology comes right back. In the semaglutide extension, patients regained about <span class="accent-e">two thirds of their lost weight within a year of stopping</span>. The drug is a counterweight that works only while it is held; stopping it lets the biology return. That is why clinicians increasingly describe obesity the way they describe high blood pressure: a chronic condition that the treatment manages rather than ends.</p>
+    <p class="rv">But the same drug trials show the limit. When people <strong>stop</strong> the medication, much of the weight comes back. In the semaglutide extension, where lifestyle support stopped along with the drug, patients regained about <span class="accent-e">two thirds of their lost weight within a year of stopping</span>. Trials that kept the lifestyle support going point the same way. In one, people switched from tirzepatide to placebo regained 14 percent of their body weight in a year, while those who stayed on it lost another 5.5 percent. The drug is a counterweight that works while it is held; stop, and much of the biology returns. That is one reason obesity is increasingly described as a chronic condition that treatment manages rather than ends.</p>
   </div>
 
   <div class="fig rv" data-chart="stop">
     <div class="card">
       <p class="fig-title">What happens when the counterweight is removed</p>
-      <p class="fig-sub">Body weight change &middot; on treatment, then after stopping</p>
+      <p class="fig-sub">Body weight change &middot; on semaglutide or placebo, then neither</p>
       <svg id="stopChart" viewBox="0 0 880 320" aria-label="Line chart showing weight loss on semaglutide then regaining most of it after discontinuation"></svg>
-      <p class="cap"><b>Source:</b> Wilding et al., STEP-1 extension, Diabetes Obesity &amp; Metabolism 2022. After withdrawal, participants regained roughly two thirds of the lost weight within a year, settling about 5.6% below their starting point.</p>
+      <p class="cap"><b>Source:</b> Wilding et al., STEP-1 extension, Diabetes Obesity &amp; Metabolism 2022, 327 people. Dots are measured averages at weeks 0, 68 and 120; the lines only join them. Drug and lifestyle support both stopped at week 68. A year later the semaglutide group had regained two thirds of its loss and was 5.6% below its starting weight. This subset had lost more (17.3%) than the full trial (14.9%), and the analyses were exploratory.</p>
     </div>
   </div>
 
   <div class="wrap">
-    <p class="rv">There are real caveats worth holding alongside the optimism. A meaningful share of the weight lost on these drugs is lean tissue, so protein and strength training matter even more on them. Cost and access are uneven, side effects are common during dose escalation, and the long-run picture is still being written. None of that changes what is new here: for the first time, a treatment reaches the biology itself, which diet and willpower never could.</p>
+    <p class="rv">There are real caveats worth holding alongside the optimism. Some of the weight lost on these drugs is lean tissue: in a body-scan substudy of the tirzepatide trial it was about a quarter of the loss, the same share as on placebo. Side effects, mostly nausea and other gut trouble, are common, especially while the dose is being stepped up. Cost and access are uneven. The long-run picture is still being written: in a trial of 17,604 people with heart disease, semaglutide cut major heart events from 8.0 to 6.5 percent over about three years, and more people stopped it because of side effects. None of that changes what is new here: a medicine that reaches appetite biology itself, on a scale that diet and willpower have not matched.</p>
   </div>
 </section>
 
@@ -375,7 +398,7 @@
       <span class="eyebrow dim">The honest middle</span>
       <h2>Hard is not the same as <em>impossible.</em></h2>
     </div>
-    <p class="rv">Hold all of it at once. The fancy diets are mostly interchangeable, and the one that works is the one a person can actually live with. Calories in and calories out is true at the foundation, but both sides move the moment someone starts, and the food on the plate changes how much gets eaten without any decision to eat more. Losing weight is achievable. Keeping it off means living, often permanently, against a body that has quietly turned down its furnace and turned up its hunger, and is in no rush to stop.</p>
+    <p class="rv">Hold all of it at once. The fancy diets are mostly interchangeable, and the one that works is the one a person can actually live with. Calories in and calories out is true at the foundation, but both sides move the moment someone starts, and the food on the plate changes how much gets eaten without any decision to eat more. Losing weight is achievable. Keeping it off means living, often for years, against a body that has turned up its hunger and may have turned down its furnace, and is in no rush to stop.</p>
 
     <p class="rv">That is the empathy the data earns: respect for anyone doing one of the genuinely hard things a human body can be asked to do, against an opponent that does not get tired. The people who manage it are overriding a survival system, day after day. The people who do not are losing a fight rigged at the level of hormones and heat.</p>
 
@@ -388,19 +411,48 @@
   <div class="wrap">
     <span class="eyebrow dim">Sources</span>
     <ol class="refs">
-      <li>Gardner CD, et al. <b>Effect of Low-Fat vs Low-Carbohydrate Diet on Weight Change (DIETFITS).</b> JAMA, 2018. <a href="https://jamanetwork.com/journals/jama/fullarticle/2673150" target="_blank" rel="noopener">jamanetwork.com</a></li>
-      <li>Sacks FM, et al. <b>Comparison of Weight-Loss Diets with Different Compositions of Fat, Protein, and Carbohydrates (POUNDS LOST).</b> NEJM, 2009. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa0804748" target="_blank" rel="noopener">nejm.org</a></li>
-      <li>Johnston BC, et al. <b>Comparison of Weight Loss Among Named Diet Programs.</b> JAMA, 2014. <a href="https://jamanetwork.com/journals/jama/fullarticle/1900510" target="_blank" rel="noopener">jamanetwork.com</a></li>
-      <li>Hall KD, et al. <b>Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain.</b> Cell Metabolism, 2019. <a href="https://www.cell.com/cell-metabolism/fulltext/S1550-4131(19)30248-7" target="_blank" rel="noopener">cell.com</a></li>
-      <li>Fothergill E, et al. <b>Persistent Metabolic Adaptation 6 Years After "The Biggest Loser" Competition.</b> Obesity, 2016. <a href="https://onlinelibrary.wiley.com/doi/full/10.1002/oby.21538" target="_blank" rel="noopener">wiley.com</a></li>
-      <li>Sumithran P, et al. <b>Long-Term Persistence of Hormonal Adaptations to Weight Loss.</b> NEJM, 2011. <a href="https://www.nejm.org/doi/full/10.1056/NEJMoa1105816" target="_blank" rel="noopener">nejm.org</a></li>
-      <li>Wing RR, Hill JO; long-term maintenance meta-analyses. <b>~80% of lost weight regained by 5 years</b> across structured programs. (AJCN 2001; subsequent reviews.) <a href="https://www.sciencedirect.com/science/article/pii/S0002916523063748" target="_blank" rel="noopener">ajcn.nutrition.org</a></li>
-      <li>Wilding JPH, et al. <b>STEP-1 (semaglutide), NEJM 2021</b>, and the <b>STEP-1 trial extension</b> (weight regain after withdrawal), Diabetes Obesity &amp; Metabolism, 2022. <a href="https://dom-pubs.onlinelibrary.wiley.com/doi/10.1111/dom.14725" target="_blank" rel="noopener">wiley.com</a></li>
-      <li>Jastreboff AM, et al. <b>SURMOUNT-1 (tirzepatide).</b> NEJM, 2022. Aronne LJ, et al. <b>SURMOUNT-5 head-to-head.</b> NEJM, 2025.</li>
-      <li>Spalding KL, et al. <b>Dynamics of Fat Cell Turnover in Humans.</b> Nature, 2008. Fat-cell number is set in childhood/adolescence and stays roughly constant in adulthood, even after major weight loss. <a href="https://www.nature.com/articles/nature06902" target="_blank" rel="noopener">nature.com</a></li>
-      <li>M&uuml;ller MJ, Bosy-Westphal A, Heymsfield SB. <b>Is there evidence for a set point that regulates human body weight?</b> F1000 Medicine Reports, 2010, on the asymmetric defense of body weight. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2990627/" target="_blank" rel="noopener">ncbi.nlm.nih.gov</a> See also <b>Obesity and Set-Point Theory</b>, StatPearls, 2023 ("obesity protects obesity").</li>
+      <li>Gardner CD, et al. <b>Effect of Low-Fat vs Low-Carbohydrate Diet on 12-Month Weight Loss (DIETFITS).</b> JAMA, 2018. <a href="https://doi.org/10.1001/jama.2018.0245" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Sacks FM, et al. <b>Comparison of Weight-Loss Diets with Different Compositions of Fat, Protein, and Carbohydrates (POUNDS LOST).</b> NEJM, 2009. <a href="https://doi.org/10.1056/NEJMoa0804748" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Johnston BC, et al. <b>Comparison of Weight Loss Among Named Diet Programs.</b> JAMA, 2014. <a href="https://doi.org/10.1001/jama.2014.10397" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Dansinger ML, et al. <b>Comparison of the Atkins, Ornish, Weight Watchers, and Zone Diets.</b> JAMA, 2005. <a href="https://doi.org/10.1001/jama.293.1.43" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Kreitzman SN, et al. <b>Glycogen storage: illusions of easy weight loss.</b> Am J Clin Nutr, 1992. <a href="https://doi.org/10.1093/ajcn/56.1.292S" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Yang MU, Van Itallie TB. <b>Composition of weight lost during short-term weight reduction.</b> J Clin Invest, 1976. <a href="https://doi.org/10.1172/JCI108519" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Hall KD, Guo J. <b>Obesity Energetics: Body Weight Regulation and the Effects of Diet Composition.</b> Gastroenterology, 2017. <a href="https://doi.org/10.1053/j.gastro.2017.01.052" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Ebbeling CB, et al. <b>Effects of a low carbohydrate diet on energy expenditure during weight loss maintenance.</b> BMJ, 2018. <a href="https://doi.org/10.1136/bmj.k4583" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Hall KD, Guo J, Speakman JR. <b>Do low-carbohydrate diets increase energy expenditure?</b> Int J Obes, 2019, a critique of the above. <a href="https://doi.org/10.1038/s41366-019-0456-3" target="_blank" rel="noopener">doi.org</a>. Reply: <a href="https://doi.org/10.1038/s41366-019-0466-1" target="_blank" rel="noopener">Ludwig DS, et al.</a></li>
+      <li>Gibson AA, et al. <b>Do ketogenic diets really suppress appetite?</b> Obes Rev, 2015. <a href="https://doi.org/10.1111/obr.12230" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Hall KD, et al. <b>Plant-based, low-fat diet versus animal-based, ketogenic diet and ad libitum energy intake.</b> Nat Med, 2021. <a href="https://doi.org/10.1038/s41591-020-01209-1" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Leibel RL, Rosenbaum M, Hirsch J. <b>Changes in energy expenditure resulting from altered body weight.</b> NEJM, 1995. <a href="https://doi.org/10.1056/NEJM199503093321001" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Hall KD, et al. <b>Ultra-Processed Diets Cause Excess Calorie Intake and Weight Gain.</b> Cell Metabolism, 2019. <a href="https://doi.org/10.1016/j.cmet.2019.05.008" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Halton TL, Hu FB. <b>The effects of high protein diets on thermogenesis, satiety and weight loss.</b> J Am Coll Nutr, 2004. <a href="https://doi.org/10.1080/07315724.2004.10719381" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Wycherley TP, et al. <b>Energy-restricted high-protein compared with standard-protein diets: a meta-analysis.</b> Am J Clin Nutr, 2012. <a href="https://doi.org/10.3945/ajcn.112.044321" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Fothergill E, et al. <b>Persistent Metabolic Adaptation 6 Years After "The Biggest Loser" Competition.</b> Obesity, 2016. <a href="https://doi.org/10.1002/oby.21538" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Hall KD. <b>Energy compensation and metabolic adaptation: "The Biggest Loser" study reinterpreted.</b> Obesity, 2022. <a href="https://doi.org/10.1002/oby.23308" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Martins C, et al. <b>Metabolic adaptation is an illusion, only present when participants are in negative energy balance.</b> Am J Clin Nutr, 2020. <a href="https://doi.org/10.1093/ajcn/nqaa220" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Rosenbaum M, et al. <b>Long-term persistence of adaptive thermogenesis in subjects who have maintained a reduced body weight.</b> Am J Clin Nutr, 2008. <a href="https://doi.org/10.1093/ajcn/88.4.906" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Rosenbaum M, Leibel RL. <b>Adaptive thermogenesis in humans.</b> Int J Obes, 2010. <a href="https://doi.org/10.1038/ijo.2010.184" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Sumithran P, et al. <b>Long-Term Persistence of Hormonal Adaptations to Weight Loss.</b> NEJM, 2011. <a href="https://doi.org/10.1056/NEJMoa1105816" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Greenway FL. <b>Physiological adaptations to weight loss and factors favouring weight regain.</b> Int J Obes, 2015. <a href="https://doi.org/10.1038/ijo.2015.59" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Anderson JW, Konz EC, Frederich RC, Wood CL. <b>Long-term weight-loss maintenance: a meta-analysis of US studies.</b> Am J Clin Nutr, 2001. <a href="https://doi.org/10.1093/ajcn/74.5.579" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Wing RR, Phelan S. <b>Long-term weight loss maintenance.</b> Am J Clin Nutr, 2005. <a href="https://doi.org/10.1093/ajcn/82.1.222S" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Polidori D, et al. <b>How Strongly Does Appetite Counter Weight Loss?</b> Obesity, 2016. <a href="https://doi.org/10.1002/oby.21653" target="_blank" rel="noopener">doi.org</a></li>
+      <li>M&uuml;ller MJ, Bosy-Westphal A, Heymsfield SB. <b>Is there evidence for a set point that regulates human body weight?</b> F1000 Medicine Reports, 2010. <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2990627/" target="_blank" rel="noopener">pmc.ncbi.nlm.nih.gov</a></li>
+      <li>Ganipisetti VM, Bollimunta P. <b>Obesity and Set-Point Theory.</b> StatPearls, 2023 (source of the Garvey quote). <a href="https://www.ncbi.nlm.nih.gov/books/NBK592402/" target="_blank" rel="noopener">www.ncbi.nlm.nih.gov</a></li>
+      <li>Spalding KL, et al. <b>Dynamics of Fat Cell Turnover in Humans.</b> Nature, 2008. <a href="https://doi.org/10.1038/nature06902" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Tchoukalova YD, et al. <b>Regional differences in cellular mechanisms of adipose tissue gain with overfeeding.</b> PNAS, 2010. <a href="https://doi.org/10.1073/pnas.1005259107" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Friedrichsen M, et al. <b>Semaglutide 2.4 mg: energy intake, appetite, control of eating, and gastric emptying.</b> Diabetes Obes Metab, 2021. <a href="https://doi.org/10.1111/dom.14280" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Urva S, et al. <b>Tirzepatide transiently delays gastric emptying.</b> Diabetes Obes Metab, 2020. <a href="https://doi.org/10.1111/dom.14110" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Wilding JPH, et al. <b>Once-Weekly Semaglutide in Adults with Overweight or Obesity (STEP 1).</b> NEJM, 2021. <a href="https://doi.org/10.1056/NEJMoa2032183" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Wilding JPH, et al. <b>Weight regain and cardiometabolic effects after withdrawal of semaglutide: the STEP 1 trial extension.</b> Diabetes Obes Metab, 2022. <a href="https://doi.org/10.1111/dom.14725" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Jastreboff AM, et al. <b>Tirzepatide Once Weekly for the Treatment of Obesity (SURMOUNT-1).</b> NEJM, 2022. <a href="https://doi.org/10.1056/NEJMoa2206038" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Look M, et al. <b>Body composition changes during weight reduction with tirzepatide in SURMOUNT-1.</b> Diabetes Obes Metab, 2025. <a href="https://doi.org/10.1111/dom.16275" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Aronne LJ, et al. <b>Continued Treatment With Tirzepatide for Maintenance of Weight Reduction (SURMOUNT-4).</b> JAMA, 2024. <a href="https://doi.org/10.1001/jama.2023.24945" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Aronne LJ, et al. <b>Tirzepatide as Compared with Semaglutide for the Treatment of Obesity (SURMOUNT-5).</b> NEJM, 2025. <a href="https://doi.org/10.1056/NEJMoa2416394" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Schnitzer TJ, et al. <b>Retatrutide Once Weekly in Adults with Knee Osteoarthritis Pain and Obesity.</b> NEJM, 2026. <a href="https://doi.org/10.1056/NEJMoa2610676" target="_blank" rel="noopener">doi.org</a></li>
+      <li>Lincoff AM, et al. <b>Semaglutide and Cardiovascular Outcomes in Obesity without Diabetes (SELECT).</b> NEJM, 2023. <a href="https://doi.org/10.1056/NEJMoa2307563" target="_blank" rel="noopener">doi.org</a></li>
+      <li>World Health Organization. <b>Global guideline on GLP-1 medicines for obesity.</b> Announced December 2025. <a href="https://www.who.int/news/item/01-12-2025-who-issues-global-guideline-on-the-use-of-glp-1-medicines-in-treating-obesity" target="_blank" rel="noopener">www.who.int</a></li>
     </ol>
-    <p class="note">Built as an evidence summary, not medical advice. Trial figures are means; individual results vary widely, and the body-composition and long-term safety picture for GLP-1 medications is still developing.</p>
+    <p class="note">Built as an evidence summary, not medical advice. Trial figures are means; individual results vary widely, and the body-composition and long-term safety picture for GLP-1 medications is still developing. Some sources were checked from their abstracts only.</p>
   </div>
 </footer>
 
@@ -508,8 +560,8 @@
     for(let v=1600;v<=2700;v+=200){const yy=Y(v);svg.appendChild(el('line',{x1:x0,y1:yy,x2:x1,y2:yy,stroke:C.grid,'stroke-width':1}));const t=fontMono(txt(x0-10,yy+4,v),11,C.faint);t.setAttribute('text-anchor','end');svg.appendChild(t);}
     const pts=[{n:'Baseline',v:2607},{n:'End of\ncontest',v:1996},{n:'6 years\nlater',v:1903}];
     const xs=[x0+90, (x0+x1)/2, x1-90];
-    // predicted line for regained body (where RMR "should" be at 6yr) ~ 2402
-    const predicted=2402;
+    // predicted line for regained body (predicted RMR at 6yr) ~ 2403
+    const predicted=2403;
     svg.appendChild(el('line',{x1:xs[2]-70,y1:Y(predicted),x2:xs[2]+40,y2:Y(predicted),stroke:C.faint,'stroke-width':2,'stroke-dasharray':'2 6','stroke-linecap':'round'}));
     const pl=fontMono(txt(xs[2]+44,Y(predicted)+4,'expected'),11,C.faint);svg.appendChild(pl);
     // gap shading between predicted and actual at 6yr
@@ -531,42 +583,6 @@
     svg._reveal=()=>{ if(reduce)return; path.style.transition='stroke-dashoffset 1.6s cubic-bezier(.3,.1,.2,1)'; path.style.strokeDashoffset=0; };
   }
 
-  /* ---------------- hormones diverging chart ---------------- */
-  function hormChart(){
-    const svg=document.getElementById('hormChart'); if(!svg) return;
-    const W=880,H=320,padL=170,padR=80,padT=20,padB=30;
-    const x0=padL,x1=W-padR;
-    const mid=(x0+x1)/2;
-    const rows=[
-      {n:'Ghrelin (hunger)', dir:1, mag:0.9, note:'still elevated'},
-      {n:'Subjective hunger', dir:1, mag:0.8, note:'still raised'},
-      {n:'Leptin (fullness)', dir:-1, mag:0.85, note:'still suppressed'},
-      {n:'Peptide YY (fullness)', dir:-1, mag:0.65, note:'still suppressed'}
-    ];
-    const rowH=(H-padT-padB)/rows.length;
-    const half=(x1-x0)/2-10;
-    // center axis
-    svg.appendChild(el('line',{x1:mid,y1:padT-2,x2:mid,y2:H-padB+2,stroke:C.grid,'stroke-width':1}));
-    svg.appendChild(fontMono(txt(mid,H-6,'baseline'),11,C.faint,null)).setAttribute('text-anchor','middle');
-    const hUp=fontMono(txt(x1,padT+10,'drives eating →'),11,C.ember);hUp.setAttribute('text-anchor','end');svg.appendChild(hUp);
-    const hDn=fontMono(txt(x0,padT+10,'← curbs eating'),11,C.jade);svg.appendChild(hDn);
-    rows.forEach((r,i)=>{
-      const cy=padT+rowH*i+rowH/2;
-      const w=r.mag*half;
-      const fill=r.dir>0?C.ember:C.jade;
-      const rx=r.dir>0?mid:mid-w;
-      const rect=el('rect',{x:r.dir>0?mid:mid,y:cy-13,width:0,height:26,rx:6,fill:fill});
-      svg.appendChild(rect);
-      const name=fontSans(txt(x0-16,cy+5,r.n),14.5,C.ink,600);name.setAttribute('text-anchor','end');svg.appendChild(name);
-      // positive notes sit outside to the right; negative notes sit inside the bar (dark text) to avoid colliding with row labels
-      const inside=r.dir<0;
-      const noteX=r.dir>0?mid+w+10:(mid-w+14);
-      const note=fontMono(txt(noteX,cy+4,r.note),11,inside?C.bg2:fill,inside?700:null);note.setAttribute('text-anchor','start');note.style.opacity=0;svg.appendChild(note);
-      r._reveal=()=>{ if(reduce){rect.setAttribute('width',w);if(r.dir<0)rect.setAttribute('x',mid-w);note.style.opacity=1;return;} rect.style.transition='width .9s cubic-bezier(.2,.7,.2,1), x .9s cubic-bezier(.2,.7,.2,1)';rect.setAttribute('width',w);if(r.dir<0)rect.setAttribute('x',mid-w);setTimeout(()=>{note.style.transition='opacity .5s';note.style.opacity=1;},600); };
-    });
-    svg._reveal=()=>rows.forEach((r,i)=>setTimeout(r._reveal,i*120));
-  }
-
   /* ---------------- GLP-1 discontinuation line ---------------- */
   function stopChart(){
     const svg=document.getElementById('stopChart'); if(!svg) return;
@@ -582,18 +598,23 @@
     const offlab=fontMono(txt((X(68)+X(120))/2,yTop-8,'stopped'),11,C.ember);offlab.setAttribute('text-anchor','middle');svg.appendChild(offlab);
     // x labels
     [[0,'week 0'],[68,'week 68'],[120,'week 120']].forEach(([w,l])=>{const t=fontMono(txt(X(w),yBot+22,l),11,C.dim);t.setAttribute('text-anchor','middle');svg.appendChild(t);});
-    // descent on drug
-    const onPath=el('path',{d:`M ${X(0)} ${Y(0)} C ${X(25)} ${Y(-9)}, ${X(50)} ${Y(-16)}, ${X(68)} ${Y(-17.3)}`,fill:'none',stroke:C.gold,'stroke-width':3.5,'stroke-linecap':'round'});
+    // placebo group, for comparison
+    const pts=[[0,0],[68,-2.0],[120,-0.1]];
+    const placebo=el('path',{d:'M '+pts.map(([w,v])=>X(w)+' '+Y(v)).join(' L '),fill:'none',stroke:C.dim,'stroke-width':2,'stroke-linejoin':'round',opacity:0.6});
+    svg.appendChild(placebo);
+    pts.slice(1).forEach(([w,v])=>svg.appendChild(el('circle',{cx:X(w),cy:Y(v),r:4,fill:C.dim})));
+    svg.appendChild(fontMono(txt(X(120)+8,Y(-0.1)+4,'placebo -0.1%'),11,C.dim));
+    // on semaglutide, then off (straight lines join the measured points)
+    const onPath=el('path',{d:`M ${X(0)} ${Y(0)} L ${X(68)} ${Y(-17.3)}`,fill:'none',stroke:C.gold,'stroke-width':3.5,'stroke-linecap':'round'});
     svg.appendChild(onPath);
-    // regain off drug
-    const offPath=el('path',{d:`M ${X(68)} ${Y(-17.3)} C ${X(85)} ${Y(-13)}, ${X(105)} ${Y(-7)}, ${X(120)} ${Y(-5.6)}`,fill:'none',stroke:C.ember,'stroke-width':3.5,'stroke-linecap':'round'});
+    const offPath=el('path',{d:`M ${X(68)} ${Y(-17.3)} L ${X(120)} ${Y(-5.6)}`,fill:'none',stroke:C.ember,'stroke-width':3.5,'stroke-linecap':'round'});
     svg.appendChild(offPath);
     // endpoints
     svg.appendChild(el('circle',{cx:X(68),cy:Y(-17.3),r:5,fill:C.gold}));
     svg.appendChild(el('circle',{cx:X(120),cy:Y(-5.6),r:5,fill:C.ember}));
-    const e1=fontSans(txt(X(68)+8,Y(-17.3)+5,'-17.3%'),14,C.gold,700);svg.appendChild(e1);
+    const e1=fontSans(txt(X(68)+10,Y(-17.3)+5,'-17.3%'),14,C.gold,700);svg.appendChild(e1);
     const e2=fontSans(txt(X(120)+8,Y(-5.6)+5,'-5.6%'),14,C.ember,700);svg.appendChild(e2);
-    const regain=fontMono(txt(X(120)+8,Y(-5.6)+24,'≈ 2/3 regained'),11,C.ember);svg.appendChild(regain);
+    const regain=fontMono(txt(X(120)+8,Y(-5.6)+24,'\u2248 2/3 regained'),11,C.ember);svg.appendChild(regain);
     [onPath,offPath].forEach((p,i)=>{const len=p.getTotalLength();p.style.strokeDasharray=len;p.style.strokeDashoffset=reduce?0:len;p._len=len;});
     svg._reveal=()=>{ if(reduce)return; onPath.style.transition='stroke-dashoffset 1.3s ease';onPath.style.strokeDashoffset=0; setTimeout(()=>{offPath.style.transition='stroke-dashoffset 1.2s ease';offPath.style.strokeDashoffset=0;},1100); };
   }
@@ -606,7 +627,7 @@
     const panels=[
       {cx:150,r:11,fill:'rgba(84,196,166,0.30)',stroke:C.jade,title:'At 165 (lean)',sub:'cells small'},
       {cx:440,r:21,fill:'rgba(240,112,58,0.55)',stroke:C.ember,title:'At 200 (heavier)',sub:'same cells, swollen'},
-      {cx:730,r:11,fill:'none',stroke:C.jade,title:'Back to 165',sub:'same cells, now empty'}
+      {cx:730,r:11,fill:'none',stroke:C.jade,title:'Back to 165',sub:'same count, small again'}
     ];
     panels.forEach((p,pi)=>{
       const spread=p.r*2+10;
@@ -691,24 +712,22 @@
   /* ---------------- build all ---------------- */
   hero();
   barChart('dietChart',{data:[
-    {name:'Low-fat\n(DIETFITS)',v:5.3,label:'-5.3',color:C.jade,zero:true},
-    {name:'Low-carb\n(DIETFITS)',v:6.0,label:'-6.0',color:C.jade,zero:true},
-    {name:'Atkins-type\n(low carb)',v:7.0,label:'-7.0',color:C.jade},
-    {name:'Zone\n(balanced)',v:6.5,label:'-6.5',color:C.jade},
-    {name:'Ornish\n(low fat)',v:6.0,label:'-6.0',color:C.jade}
-  ],max:9,zeroAtTop:true,grid:3,ylab:'kg lost (more = down)',padB:64});
+    {name:'Atkins\n(low carb)',v:2.1,label:'-2.1',color:C.jade},
+    {name:'Zone\n(balanced)',v:3.2,label:'-3.2',color:C.jade},
+    {name:'Weight Watchers\n(calories)',v:3.0,label:'-3.0',color:C.jade},
+    {name:'Ornish\n(low fat)',v:3.3,label:'-3.3',color:C.jade}
+  ],max:4,zeroAtTop:true,grid:4,ylab:'kg lost (more = down)',padB:64});
   barChart('upfChart',{data:[
-    {name:'Unprocessed\nmenu',v:2500,label:'2,500',color:C.jade},
-    {name:'Ultra-processed\nmenu',v:3000,label:'3,000',color:C.ember}
+    {name:'Unprocessed\nmenu',v:2491,label:'2,491',color:C.jade},
+    {name:'Ultra-processed\nmenu',v:2963,label:'2,963',color:C.ember}
   ],max:3300,grid:3,gap:0.5,ymin:0,ylab:'kcal eaten per day',padB:64});
   blChart();
-  hormChart();
   barChart('glpChart',{data:[
-    {name:'Lifestyle\nalone',v:5,label:'~5%',color:C.dim,faded:true},
-    {name:'Semaglutide\n(STEP-1)',v:14.9,label:'14.9%',color:C.gold},
-    {name:'Tirzepatide\n(SURMOUNT-1)',v:22.5,label:'22.5%',color:C.gold},
-    {name:'Retatrutide\n(phase 2)',v:24,label:'~24%',color:C.gold}
-  ],max:27,grid:3,gap:0.4,ylab:'% body weight lost',padB:64});
+    {name:'Semaglutide\nSTEP 1',v:14.9,label:'14.9%',color:C.gold},
+    {name:'Placebo\nSTEP 1',v:2.4,label:'2.4%',color:C.dim,faded:true},
+    {name:'Tirzepatide\nSURMOUNT-1',v:20.9,label:'20.9%',color:C.gold},
+    {name:'Placebo\nSURMOUNT-1',v:3.1,label:'3.1%',color:C.dim,faded:true}
+  ],max:24,grid:3,gap:0.4,ylab:'% body weight lost',padB:64});
   stopChart();
   cellDiagram();
   trajChart();
