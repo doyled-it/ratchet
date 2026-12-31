@@ -487,11 +487,11 @@
 
     // effort curve (jade): down from baseline
     const effort=[[x0,base],[x0+170,base+18],[x0+330,bottom-30],[x0+430,bottom-6]];
-    const dPath=`M ${effort[0][0]} ${effort[0][1]} C ${x0+90} ${base}, ${x0+150} ${base+90}, ${x0+330} ${bottom-30} S ${x0+400} ${bottom-2}, ${x0+430} ${bottom-6}`;
+    const dPath=`M ${effort[0][0]} ${effort[0][1]} C ${x0+90} ${base}, ${x0+150} ${base+90}, ${x0+330} ${bottom-30} C ${x0+370} ${bottom-15}, ${x0+400} ${bottom-6}, ${x0+430} ${bottom-6}`;
     const eff=el('path',{d:dPath,fill:'none',stroke:C.jade,'stroke-width':3.5,'stroke-linecap':'round'});
     svg.appendChild(eff);
     // pull curve (ember): rising back toward baseline
-    const pPath=`M ${x0+430} ${bottom-6} C ${x0+560} ${bottom-30}, ${x0+700} ${base+150}, ${x0+820} ${base+34} S ${x1-10} ${base+18}, ${x1} ${base+14}`;
+    const pPath=`M ${x0+430} ${bottom-6} C ${x0+560} ${bottom-30}, ${x0+700} ${base+150}, ${x0+820} ${base+34} C ${x0+845} ${base+10}, ${x1-30} ${base+14}, ${x1} ${base+14}`;
     const pull=el('path',{d:pPath,fill:'none',stroke:C.ember,'stroke-width':3.5,'stroke-linecap':'round'});
     svg.appendChild(pull);
 
